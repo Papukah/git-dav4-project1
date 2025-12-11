@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+    padding: 0;
+    position: relative;
+    font-family: "Poppins", sans-serif;
+}
+.body {
+    height: 100vh;
+}
+.title1 {
+    left: 120px;
+    color: hsl(234, 12%, 34%);
+    font-weight: 200;
+    font-size: 30px;
+}
+.title2 {
+    left: 120px;
+    font-weight: 800;
+    font-size: 30px;
+    color: hsl(0, 0%, 40%)
+}
+.titles {
+    width: 600px;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 60px;
+}
+.subtitle {
+    color: hsl(234, 12%, 34%);
+    font-weight: 200;
+    font-size:18px;
+    width: 600px;
+    text-align: center;
+}
+.container {
+    top: 270px;
+    left: 230px;
+    background-color:white;
+    width: 400px;
+    height: 260px;
+    box-shadow:0 0 10px 0  #888888;
+    border-radius: 10px;
+}
+.container-title {
+    position: absolute;
+    top: 20px;
+    left: 50px;
+    font-weight: 500;
+    font-size: 20px;
+}
+.container-subtitle {
+    position: absolute;
+    top: 50px;
+    left: 50px;
+    font-size: 15px;
+    width: 270px;
+}
+.color-splitter {
+    position: absolute;
+    top: 0;
+    height: 5px;
+    width: 400px;
+    background-color: hsl(180, 62%, 55%);
+    border-radius: 10px;
+}
+.container-img {
+    position: absolute;
+    right: 10px;
+    bottom: 20px;
+}
+.container-2 {
+    top: 20px;
+    left: 1120px;
+    background-color:white;
+    width: 400px;
+    height: 260px;
+    box-shadow:0 0 10px 0  #888888;
+    border-radius: 10px;
+}
+.color-splitter-2 {
+    position: absolute;
+    top: 0;
+    height: 5px;
+    width: 400px;
+    background-color:hsl(212, 86%, 64%);
+    border-radius: 10px;
+}
+.container-3 {
+    top: -410px;
+    left: 680px;
+    background-color:white;
+    width: 400px;
+    height: 260px;
+    box-shadow:0 0 10px 0  #888888;
+    border-radius: 10px;
+}
+.color-splitter-3 {
+    position: absolute;
+    top: 0;
+    height: 5px;
+    width: 400px;
+    background-color:hsl(0, 78%, 62%);
+    border-radius: 10px;
+}
+.container-4 {
+    top: -390px;
+    left: 680px;
+    background-color:white;
+    width: 400px;
+    height: 260px;
+    box-shadow:0 0 10px 0  #888888;
+    border-radius: 10px;
+}
+.color-splitter-4 {
+    position: absolute;
+    top: 0;
+    height: 5px;
+    width: 400px;
+    background-color:hsl(34, 97%, 64%);
+    border-radius: 10px;
+}
